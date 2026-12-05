@@ -845,17 +845,23 @@
  },
  {
   "id": 23,
-  "name": "透明质酸钠",
-  "price": "200",
+  "name": "透明质酸钠10-20-30-40-60万单位食品级",
+  "price": "135-200",
   "ratio": 0.9481,
-  "main": "3/images/23_透明质酸钠/主图.png",
+  "main": "3/images/23_透明质酸钠/透明质酸钠主图.png",
   "main_thumb": "3/images/23_透明质酸钠/主图_thumb.jpg",
   "images": [
-   "3/images/23_透明质酸钠/主图.png"
+   "3/images/23_透明质酸钠/透明质酸钠主图.png",
+   "3/images/23_透明质酸钠/透明质酸钠代灌胶囊.jpg",
+   "3/images/23_透明质酸钠/胶囊及粉剂成分表.png"
   ],
   "use": [
    {
-    "text": "透明质酸钠（10-20-30-40-60万Da）食品级·5规格混合.使用说明.Ai功用科普.成分表等",
+    "text": "透明质酸钠代灌胶囊 使用说明.Ai功用科普.成分表等",
+    "url": "https://sps.yy-gp.com/h9d8w/i.html#s=P130:2"
+   },
+   {
+    "text": "透明质酸钠 使用说明.Ai功用科普.成分表等",
     "url": "https://sps.yy-gp.com/h9d8w/i.html#s=P103:1"
    }
   ],
@@ -867,7 +873,7 @@
     "nickname": "EternallawVita正分子营养店"
    }
   ],
-  "direct": "https://huangsuning.yuanchu.cloud/goods/67",
+  "direct": "https://huangsuning.yuanchu.cloud/goods/9288991",
   "science_qr": [],
   "qr_tips": {},
   "contact": null,
@@ -1085,18 +1091,28 @@
  },
  {
   "id": 30,
-  "name": "肌肽代灌胶囊",
-  "price": "145",
+  "name": "肌肽代灌胶囊_肌肽粉_肌肽丙氨酸定制代灌胶囊",
+  "price": "145-180",
   "ratio": 0.9481,
-  "main": "3/images/30_肌肽代灌胶囊/主图.png",
+  "main": "3/images/30_肌肽代灌胶囊/主图-更新.png",
   "main_thumb": "3/images/30_肌肽代灌胶囊/主图_thumb.jpg",
   "images": [
-   "3/images/30_肌肽代灌胶囊/主图.png"
+   "3/images/30_肌肽代灌胶囊/主图-更新.png",
+   "3/images/30_肌肽代灌胶囊/肌肽丙氨酸定制代灌胶囊.jpg",
+   "3/images/30_肌肽代灌胶囊/肌肽代灌胶囊-轮播图-02.jpg"
   ],
   "use": [
    {
-    "text": "L-肌肽代灌胶囊.使用说明.Ai功用科普.成分表等",
+    "text": "肌肽代灌胶囊 使用说明.Ai功用科普.成分表等",
     "url": "https://sps.yy-gp.com/h9d8w/i.html#s=P116:1"
+   },
+   {
+    "text": "肌肽原料粉 使用说明.Ai功用科普.成分表等",
+    "url": "https://sps.yy-gp.com/h9d8w/i.html#s=P131:0.6"
+   },
+   {
+    "text": "肌肽丙氨酸定制代灌胶囊 使用说明.Ai功用科普.成分表等",
+    "url": "https://sps.yy-gp.com/h9d8w/i.html#s=P132:2"
    }
   ],
   "articles": [],
@@ -1107,7 +1123,7 @@
     "nickname": "EternallawVita正分子营养店"
    }
   ],
-  "direct": "https://huangsuning.yuanchu.cloud/goods/159",
+  "direct": "https://huangsuning.yuanchu.cloud/goods/9288992",
   "science_qr": [],
   "qr_tips": {},
   "contact": null,
