@@ -1435,7 +1435,8 @@
   "contact": null,
   "specs": [],
   "soldout": false,
-  "presale": null
+  "presale": null,
+  "hidden": false
  },
  {
   "id": 40,
