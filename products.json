@@ -2796,5 +2796,42 @@
   "soldout": false,
   "presale": null,
   "hidden": false
+ },
+ {
+  "id": 87,
+  "name": "安琪酵母•酵母蛋白粉90%908g每罐",
+  "price": "90",
+  "ratio": 1.6537,
+  "main": "1/images/87_酵母蛋白粉908g每罐/01-主图.jpg",
+  "main_thumb": "1/images/87_酵母蛋白粉908g每罐/主图_thumb.jpg",
+  "images": [
+   "1/images/87_酵母蛋白粉908g每罐/01-主图.jpg",
+   "1/images/87_酵母蛋白粉908g每罐/微信图片_20261206195439_2207_42.jpg",
+   "1/images/87_酵母蛋白粉908g每罐/微信图片_20261206195440_2208_42.jpg",
+   "1/images/87_酵母蛋白粉908g每罐/微信图片_20261206195441_2209_42.jpg",
+   "1/images/87_酵母蛋白粉908g每罐/微信图片_20261206195443_2212_42.jpg",
+   "1/images/87_酵母蛋白粉908g每罐/微信图片_20261206195444_2213_42.jpg",
+   "1/images/87_酵母蛋白粉908g每罐/微信图片_20261206195436_2205_42.jpg",
+   "1/images/87_酵母蛋白粉908g每罐/微信图片_20261206195437_2206_42.jpg",
+   "1/images/87_酵母蛋白粉908g每罐/微信图片_20261206195445_2214_42.jpg",
+   "1/images/87_酵母蛋白粉908g每罐/微信图片_20261206195446_2215_42.jpg",
+   "1/images/87_酵母蛋白粉908g每罐/微信图片_20261206195447_2216_42.jpg"
+  ],
+  "use": [
+   {
+    "text": "安琪酵母•酵母蛋白粉90%908g每罐 使用说明.Ai功用科普.成分表等",
+    "url": "https://sps.yy-gp.com/h9d8w/i.html#s=P120:20"
+   }
+  ],
+  "articles": [],
+  "buy": [],
+  "direct": "https://huangsuning.yuanchu.cloud/goods/161",
+  "science_qr": [],
+  "qr_tips": {},
+  "contact": null,
+  "specs": [],
+  "soldout": false,
+  "presale": null,
+  "hidden": false
  }
 ]
