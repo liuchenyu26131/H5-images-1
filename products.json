@@ -2834,5 +2834,30 @@
   "soldout": false,
   "presale": null,
   "hidden": false
+ },
+ {
+  "id": 88,
+  "name": "结肠溶明胶空心胶囊",
+  "price": "60",
+  "ratio": 0.9831,
+  "main": "2/images/88_黄山结肠胶囊壳/01_黄山结肠胶囊壳_主图.jpg",
+  "main_thumb": "2/images/88_黄山结肠胶囊壳/主图_thumb.jpg",
+  "images": [
+   "2/images/88_黄山结肠胶囊壳/01_黄山结肠胶囊壳_主图.jpg",
+   "2/images/88_黄山结肠胶囊壳/02.jpg",
+   "2/images/88_黄山结肠胶囊壳/03.jpg",
+   "2/images/88_黄山结肠胶囊壳/04.jpg"
+  ],
+  "use": [],
+  "articles": [],
+  "buy": [],
+  "direct": "https://huangsuning.yuanchu.cloud/goods/9288996",
+  "science_qr": [],
+  "qr_tips": {},
+  "contact": null,
+  "specs": [],
+  "soldout": false,
+  "presale": null,
+  "hidden": false
  }
 ]
