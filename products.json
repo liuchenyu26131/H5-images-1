@@ -1951,25 +1951,30 @@
  },
  {
   "id": 55,
-  "name": "甘氨酸镁（无味）原料粉",
-  "price": "60",
+  "name": "甘氨酸镁(无味)原料粉 _无味甘氨酸镁复合粉",
+  "price": "48-60",
   "ratio": 1.0,
-  "main": "3/images/55_甘氨酸镁/甘氨酸镁（无味）_主图.png",
+  "main": "3/images/55_甘氨酸镁/甘氨酸镁（无味）_主图.jpg",
   "main_thumb": "3/images/55_甘氨酸镁/主图_thumb.jpg",
   "images": [
-   "3/images/55_甘氨酸镁/甘氨酸镁（无味）_主图.png",
+   "3/images/55_甘氨酸镁/甘氨酸镁（无味）_主图.jpg",
    "3/images/55_甘氨酸镁/甘氨酸镁原料包装桶.jpg",
-   "3/images/55_甘氨酸镁/检测报告_20261212152129_2379_42.jpg"
+   "3/images/55_甘氨酸镁/检测报告_20261212152129_2379_42.jpg",
+   "3/images/55_甘氨酸镁/无味甘氨酸镁复合粉_外观包装.jpg"
   ],
   "use": [
    {
     "text": "甘氨酸镁（无味）原料粉 使用说明.Ai功用科普.成分表等",
     "url": "https://sps.yy-gp.com/h9d8w/i.html#s=P133:1"
+   },
+   {
+    "text": "无味甘氨酸镁复合粉 使用说明.Ai功用科普.成分表等",
+    "url": "https://sps.yy-gp.com/h9d8w/i.html#s=P134:0.5"
    }
   ],
   "articles": [],
   "buy": [],
-  "direct": "https://huangsuning.yuanchu.cloud/goods/9288995",
+  "direct": "https://huangsuning.yuanchu.cloud/goods/9288997",
   "science_qr": [],
   "qr_tips": {},
   "contact": null,
